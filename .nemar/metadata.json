@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Microelectrode recordings (MER) from deep brain stimulation surgery in Parkinson's disease (STN targeting, 14 patients)",
-  "description": "Intraoperative microelectrode recordings (MER) from 14 patients with Parkinson's disease undergoing stereotactic deep brain stimulation (DBS) surgery targeting the subthalamic nucleus. Each file holds up to three channels recorded at a given depth, and depths are classified as inside (STN-IN) or outside (STN-OUT) the nucleus by neurophysiologists and surgeons. The data are unfiltered signals re-packaged in iEEG-BIDS from a public Zenodo release.",
-  "methods_description": "Recordings were acquired during DBS implantation surgery at La Fe Hospital (Valencia, Spain). Each depth produced one file with up to three channels of int16 data, sampled at about 12 kHz, with no filtering or processing applied. They were converted losslessly to BrainVision float32 format with BIDS sidecars.",
+  "description": "Intraoperative microelectrode recordings (MER) from 14 patients with Parkinson's disease undergoing stereotactic surgery for deep brain stimulation (DBS) electrode implantation in the subthalamic nucleus. Up to three channels were recorded at multiple depths per trajectory, with each depth classified as inside (STN-IN) or outside (STN-OUT) the nucleus by neurophysiologists and surgeons. The data are an unfiltered, lossless iEEG-BIDS re-packaging of a public Zenodo release.",
+  "methods_description": "Recordings were acquired during DBS surgery at La Fe Hospital (Valencia, Spain). Each depth was saved as its own file with up to three channels, and no filtering or processing was applied. The original MATLAB int16 arrays were converted losslessly to BrainVision float32 with BIDS sidecars. Sampling rates were computed per run from the time vectors (about 12000 Hz or 12019 Hz).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -48,7 +48,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "intraoperative monitoring"
+      "term": "intraoperative recording"
     }
   ],
   "related_identifiers": [
@@ -84,17 +84,17 @@
     "ieeg"
   ],
   "sizes": [
-    "15.19 GB (2488 files)"
+    "16.57 GB (2714 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
     ".mat",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "1b0ae617bba204a7d21bfdf09d5faa175c0379790a14017e31e14735140f0033"
+  "source_hash": "c850fe72e292f65359d10d8a8e604e2a435c8a657bcee4f70eecf1cff6f8b59f"
 }
